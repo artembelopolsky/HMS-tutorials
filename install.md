@@ -16,12 +16,12 @@ Anaconda is an easy way to install *Jupyter Notebooks*, which is an even easier 
 
 # Download and install Anaconda 
 
-1. Go to the [Anaconda Website](https://www.anaconda.com/download/success) and choose a Python 3.x graphical installer.
+1. Go to the [Anaconda Website](https://www.anaconda.com/download/success) and choose the graphical installer for your operating system (Windows/Mac/Linux).
 2. Locate your download and double click it.
 3. Pay attention to Anaconda's installation instructions.
     - the installation path must not contain spaces. 
     - choose to add Anaconda to your PATH during the installation, even though this is not recommended by the installer. Then you will be able to use Anaconda from the *Anaconda Prompt* (recommended).
-    - you don't need to install *VSCode* editor, since we will use *Spyder*.
+4. On the final *Finish* screen, uncheck the last two options, so that the installer doesn't launch Anaconda Navigator or the getting-started pages. We will work from the *Anaconda Prompt* and *Spyder* instead.
 
 
 
